@@ -3,7 +3,7 @@ package com.hugofont.tema4gradle;
 /**
  * Representa un jugador de fútbol.
  */
-public class jugador {
+public class Jugador {
 
     /**
      * Dorsal del jugador.
@@ -51,7 +51,7 @@ public class jugador {
      * @param pase    Nivel de pase.
      * @param tiro    Nivel de tiro.
      */
-    public jugador(int dorsal, String nombre, int portero,
+    public Jugador(int dorsal, String nombre, int portero,
                    int defensa, int regate, int pase, int tiro) {
         this.dorsal = dorsal;
         this.nombre = nombre;
